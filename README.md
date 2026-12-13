@@ -4,10 +4,6 @@
 
 <br />
 
-<a href="https://www.linkedin.com/in/james-martinez"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:mankinreal.dev@gmail.com"><img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<img src="https://img.shields.io/badge/New%20Mexico%2C%20US-1e293b?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location: New Mexico, US" />
-
 </div>
 
 ## About me
