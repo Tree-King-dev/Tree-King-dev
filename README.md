@@ -2,7 +2,7 @@
 
 <img src="./assets/header.svg" alt="Tailong Lin — Senior Software Engineer" width="100%" />
 
-<h2 align="center">👋 If my Chinese name is a little tricky to pronounce,<br />feel free to call me <code>James</code>.</h2>
+<h2 align="center">👋 If my Chinese name is a little tricky to pronounce,<br />feel free to call me <code>James Martinez</code>.</h2>
 
 </div>
 
