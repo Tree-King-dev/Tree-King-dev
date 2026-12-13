@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="James Martinez — Senior Full-Stack & AI Engineer" width="100%" />
+<img src="./assets/header.svg" alt="Tailong Lin — Senior Full-Stack & AI Engineer" width="100%" />
 
 <br />
 
