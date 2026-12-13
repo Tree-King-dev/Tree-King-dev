@@ -10,6 +10,8 @@
 
 I'm a senior software engineer with 14 years of experience designing, building, and maintaining enterprise applications, distributed backend systems, and cloud platforms. I own complex engineering projects from technical design through implementation, testing, and deployment.
 
+> 👋 If my Chinese name is a little tricky to pronounce, feel free to call me James.
+
 - 🔭 **Now:** building Java Spring Boot microservices for enterprise workflow applications with more than 80,000 active users
 - ⚙️ **Focus:** scalable APIs, database performance, event-driven processing, and modernizing legacy systems
 - 🧠 **Also shipping:** Python search services using embeddings and retrieval-augmented generation
