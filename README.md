@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Tailong Lin — Senior Full-Stack & AI Engineer" width="100%" />
+<img src="./assets/header.svg" alt="Tailong Lin — Senior Software Engineer" width="100%" />
 
 <br />
 
@@ -8,12 +8,13 @@
 
 ## About me
 
-I'm a senior full-stack and AI engineer with 10+ years of experience building reliable, scalable software. My background is in backend development, distributed systems, and cloud infrastructure, and my recent work is in AI engineering: LLM-powered applications, RAG pipelines, and intelligent document processing.
+I'm a senior software engineer with 14 years of experience designing, building, and maintaining enterprise applications, distributed backend systems, and cloud platforms. I own complex engineering projects from technical design through implementation, testing, and deployment.
 
-- 🔭 **Now:** leading AI-powered document processing at **Entrada**, using Python, FastAPI, Next.js, and PostgreSQL
-- 🧠 **Focus:** structured extraction, source grounding, LLM output validation, and human-in-the-loop review
-- ⚙️ **Also shipping:** Java/Spring Boot and Go microservices, plus Rust utilities (Tokio, Serde) for performance-critical data processing
-- 🎓 **Education:** M.S. in Computer Science
+- 🔭 **Now:** building Java Spring Boot microservices for enterprise workflow applications with more than 80,000 active users
+- ⚙️ **Focus:** scalable APIs, database performance, event-driven processing, and modernizing legacy systems
+- 🧠 **Also shipping:** Python search services using embeddings and retrieval-augmented generation
+- 🎓 **Education:** B.Eng. in Software Engineering
+- 🌐 **Languages:** Mandarin Chinese (native), English (professional working proficiency)
 
 ## What I build
 
@@ -21,23 +22,23 @@ I'm a senior full-stack and AI engineer with 10+ years of experience building re
 <tr>
 <td width="33%" valign="top">
 
-### 🤖 AI & LLM systems
+### 🧩 Backend & distributed systems
 
-RAG pipelines, embeddings and vector search, structured document extraction, and model evaluation, with every output linked back to its source evidence.
-
-</td>
-<td width="33%" valign="top">
-
-### 🧩 Backend & distributed
-
-REST APIs and microservices in Python, Java, Go, and Rust, with asynchronous processing, concurrency, and retry-safe integrations.
+Spring Boot microservices, REST and gRPC APIs, and Kafka pipelines that handle more than 1.5 million business events a day.
 
 </td>
 <td width="33%" valign="top">
 
-### 🖥️ Full-stack products
+### ☁️ Cloud & delivery
 
-React and Next.js interfaces with review queues, validation, accessibility, and role-based access, backed by well-modeled PostgreSQL.
+Containerized services on Kubernetes, CI/CD pipelines, and automated testing that raised critical-service coverage to 85%.
+
+</td>
+<td width="33%" valign="top">
+
+### 🖥️ Full-stack & AI features
+
+React and Vue dashboards with role-based access, plus RAG-based knowledge search with evaluation cases for answer relevance.
 
 </td>
 </tr>
@@ -48,53 +49,60 @@ React and Next.js interfaces with review queues, validation, accessibility, and 
 **Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,java,go,rust,ts,js,cs,bash&theme=dark" alt="Python, Java, Go, Rust, TypeScript, JavaScript, C#, Bash" />
-</p>
-
-**Frontend**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,bootstrap,html,css&theme=dark" alt="React, Next.js, Redux, Tailwind CSS, Bootstrap, HTML5, CSS3" />
+  <img src="https://skillicons.dev/icons?i=java,py,ts,js&theme=dark" alt="Java, Python, TypeScript, JavaScript" />
 </p>
 
 **Backend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=fastapi,django,flask,spring,hibernate,nodejs,express,dotnet&theme=dark" alt="FastAPI, Django, Flask, Spring, Hibernate, Node.js, Express, .NET" />
+  <img src="https://skillicons.dev/icons?i=spring,fastapi,nodejs,express,hibernate,graphql&theme=dark" alt="Spring Boot, FastAPI, Node.js, Express, Hibernate, GraphQL" />
 </p>
 
-**AI & LLM engineering**
+**Frontend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vue,nextjs,redux,tailwind,html,css&theme=dark" alt="React, Vue.js, Next.js, Redux, Tailwind CSS, HTML5, CSS3" />
+</p>
+
+**Data & messaging**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb,elasticsearch,kafka,rabbitmq&theme=dark" alt="PostgreSQL, MySQL, Redis, MongoDB, Elasticsearch, Apache Kafka, RabbitMQ" />
+</p>
+
+**Cloud & DevOps**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,gitlab,githubactions,terraform,nginx,linux&theme=dark" alt="AWS, Docker, Kubernetes, Jenkins, GitLab CI/CD, GitHub Actions, Terraform, Nginx, Linux" />
+  <br /><br />
+  <img src="https://img.shields.io/badge/Alibaba%20Cloud-0f172a?style=for-the-badge&logo=alibabacloud&logoColor=white" alt="Alibaba Cloud" />
+</p>
+
+**AI & machine learning**
 
 <p>
   <img src="https://img.shields.io/badge/OpenAI%20API-0f172a?style=for-the-badge" alt="OpenAI API" />
-  <img src="https://img.shields.io/badge/Anthropic%20API-0f172a?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic API" />
   <img src="https://img.shields.io/badge/LangChain-0f172a?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
   <img src="https://img.shields.io/badge/RAG-0f172a?style=for-the-badge" alt="RAG" />
-  <img src="https://img.shields.io/badge/pgvector-0f172a?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector" />
-  <img src="https://img.shields.io/badge/Embeddings%20%26%20Vector%20Search-0f172a?style=for-the-badge" alt="Embeddings and vector search" />
-  <img src="https://img.shields.io/badge/Model%20Evaluation-0f172a?style=for-the-badge" alt="Model evaluation" />
-</p>
-
-**Data, cloud & DevOps**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,aws,docker,kubernetes,githubactions,linux,git&theme=dark" alt="PostgreSQL, MySQL, Redis, AWS, Docker, Kubernetes, GitHub Actions, Linux, Git" />
+  <img src="https://img.shields.io/badge/Vector%20Databases-0f172a?style=for-the-badge" alt="Vector databases" />
+  <img src="https://img.shields.io/badge/Embeddings-0f172a?style=for-the-badge" alt="Embeddings" />
+  <img src="https://img.shields.io/badge/LLM%20Evaluation-0f172a?style=for-the-badge" alt="LLM evaluation" />
 </p>
 
 ## Featured work
 
-| Project | Domain | What it does |
+| Project | Stack | What it does |
 | :-- | :-- | :-- |
-| **Document Extraction & Evidence Review** | Applied AI | Upload files, extract structured values, link each result to its source text, and record reviewer corrections. Test documents with missing, conflicting, and ambiguous fields make model revisions easy to compare. |
-| **Customer Engagement Analytics & Event Quality** | SaaS analytics | Event normalization and deduplication with separate event-time and ingestion-time handling for late data, plus reconciliations between raw activity and cohort reports. |
-| **Clinical Intake & Records Integration** | Healthcare workflows | Multi-step intake forms with saved drafts, review states, and staff-specific field access, integrated with upstream records through versioned payloads and retry-safe imports. |
+| **Enterprise Workflow & Operations Platform** | Java, Spring Boot, PostgreSQL, Redis, Kafka, React, Kubernetes | A workflow platform for approvals, financial records, internal operations, and reporting. Supports about 80,000 active users and handles more than 1.5 million events daily. |
+| **Multi-Tenant SaaS Management System** | Java, Spring Cloud, Vue.js, MySQL, Redis, RabbitMQ | A business management platform for customer accounts, billing, and reporting with tenant-aware data access. Reporting became 45% faster, and the system supports over 120 business customers. |
+| **AI-Powered Internal Knowledge Search** | Python, FastAPI, LangChain, PostgreSQL, vector search, OpenAI API | Lets employees search technical documentation with natural-language questions, using document ingestion, embeddings, vector search, and retrieval-augmented answers. |
 
 ## How I work
 
-- **Evidence over vibes.** Model outputs are grounded in source text and checked with targeted regression tests.
-- **Failure paths first.** I test partial submissions, conflicting edits, and failed upstream requests before the happy path.
-- **Right tool for the job.** Python for AI and APIs, Java and Go for services, Rust where performance and type safety matter most.
-- **Team multiplier.** Architecture, code reviews, and mentoring are part of shipping.
+- **Measure, then optimize.** Query tuning and Redis caching cut average API latency by 38%.
+- **Tests before trust.** JUnit, Mockito, and Testcontainers cover the services that matter most.
+- **Small, deployable pieces.** I refactor monoliths into independently deployable services to simplify releases.
+- **Team multiplier.** Code reviews, architecture discussions, incident investigations, and mentoring are part of shipping.
 
 ## GitHub activity
 
@@ -111,8 +119,8 @@ React and Next.js interfaces with review queues, validation, accessibility, and 
 
 <div align="center">
 
-**Open to conversations about AI engineering, backend architecture, and hard problems.**
+**Open to conversations about backend architecture, distributed systems, cloud engineering, and AI-powered applications.**
 
-<a href="https://tree-king-dev.github.io">Portfolio</a> · <a href="https://www.linkedin.com/in/james-martinez">LinkedIn</a> · <a href="mailto:mankinreal.dev@gmail.com">Email</a>
+<a href="https://tree-king-dev.github.io">Portfolio</a> · <a href="mailto:mankinreal.dev@gmail.com">Email</a>
 
 </div>
