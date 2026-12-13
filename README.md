@@ -13,7 +13,7 @@ I'm a senior full-stack and AI engineer with 10+ years of experience building re
 - 🔭 **Now:** leading AI-powered document processing at **Entrada**, using Python, FastAPI, Next.js, and PostgreSQL
 - 🧠 **Focus:** structured extraction, source grounding, LLM output validation, and human-in-the-loop review
 - ⚙️ **Also shipping:** Java/Spring Boot and Go microservices, plus Rust utilities (Tokio, Serde) for performance-critical data processing
-- 🎓 **Education:** M.S. in Computer Science, New Mexico State University
+- 🎓 **Education:** M.S. in Computer Science
 
 ## What I build
 
