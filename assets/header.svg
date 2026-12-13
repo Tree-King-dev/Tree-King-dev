@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" role="img" aria-label="James Martinez — Senior Full-Stack and AI Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#111a35"/>
+      <stop offset="1" stop-color="#1a1240"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c084fc" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#c084fc" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <clipPath id="card">
+      <rect width="1200" height="300" rx="18"/>
+    </clipPath>
+    <style>
+      .name  { font: 700 60px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill: #f8fafc; letter-spacing: -1px; }
+      .role  { font: 500 24px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill: url(#accent); }
+      .stack { font: 400 17px ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace; fill: #94a3b8; }
+      .prompt { fill: #38bdf8; }
+      .cursor { fill: #38bdf8; animation: blink 1.1s steps(1) infinite; }
+      .fade1 { animation: rise 0.9s ease-out both; }
+      .fade2 { animation: rise 0.9s ease-out 0.25s both; }
+      .fade3 { animation: rise 0.9s ease-out 0.5s both; }
+      .line  { stroke-dasharray: 420; stroke-dashoffset: 420; animation: draw 1.4s ease-out 0.6s forwards; }
+      .orbA  { animation: drift 14s ease-in-out infinite alternate; }
+      .orbB  { animation: drift 18s ease-in-out infinite alternate-reverse; }
+      .node  { animation: pulse 3s ease-in-out infinite; }
+      .n2 { animation-delay: 0.6s; } .n3 { animation-delay: 1.2s; } .n4 { animation-delay: 1.8s; } .n5 { animation-delay: 2.4s; }
+      @keyframes blink { 50% { opacity: 0; } }
+      @keyframes rise  { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes draw  { to { stroke-dashoffset: 0; } }
+      @keyframes drift { from { transform: translate(0, 0); } to { transform: translate(50px, 24px); } }
+      @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) {
+        .cursor, .fade1, .fade2, .fade3, .orbA, .orbB, .node { animation: none; }
+        .line { animation: none; stroke-dashoffset: 0; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <circle class="orbA" cx="180" cy="40" r="260" fill="url(#glowA)"/>
+    <circle class="orbB" cx="1010" cy="280" r="300" fill="url(#glowB)"/>
+
+    <!-- network motif -->
+    <g stroke="#818cf8" stroke-opacity="0.35" stroke-width="1.2" fill="none">
+      <path d="M880 80 L960 130 L1050 90 L1120 150 L1040 210 L960 130 M1050 90 L1040 210 M880 80 L900 190 L960 130 M900 190 L1040 210"/>
+    </g>
+    <g fill="#a5b4fc">
+      <circle class="node"    cx="880"  cy="80"  r="5"/>
+      <circle class="node n2" cx="960"  cy="130" r="7"/>
+      <circle class="node n3" cx="1050" cy="90"  r="5"/>
+      <circle class="node n4" cx="1120" cy="150" r="5"/>
+      <circle class="node n5" cx="1040" cy="210" r="6"/>
+      <circle class="node n3" cx="900"  cy="190" r="4"/>
+    </g>
+
+    <text class="name fade1" x="72" y="128">James Martinez</text>
+    <path class="line" d="M74 152 H494" stroke="url(#accent)" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <text class="role fade2" x="72" y="198">Senior Full-Stack &amp; AI Engineer</text>
+    <g class="fade3">
+      <text class="stack" x="72" y="244"><tspan class="prompt">❯ </tspan>Python · Java · Go · Rust · TypeScript · LLMs &amp; Cloud Systems</text>
+      <rect class="cursor" x="716" y="229" width="10" height="19" rx="1"/>
+    </g>
+  </g>
+</svg>
