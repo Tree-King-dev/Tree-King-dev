@@ -2,15 +2,13 @@
 
 <img src="./assets/header.svg" alt="Tailong Lin — Senior Software Engineer" width="100%" />
 
-<br />
+<h2 align="center">👋 If my Chinese name is a little tricky to pronounce,<br />feel free to call me <code>James</code>.</h2>
 
 </div>
 
 ## About me
 
 I'm a senior software engineer with 14 years of experience designing, building, and maintaining enterprise applications, distributed backend systems, and cloud platforms. I own complex engineering projects from technical design through implementation, testing, and deployment.
-
-> 👋 If my Chinese name is a little tricky to pronounce, feel free to call me James.
 
 - 🔭 **Now:** building Java Spring Boot microservices for enterprise workflow applications with more than 80,000 active users
 - ⚙️ **Focus:** scalable APIs, database performance, event-driven processing, and modernizing legacy systems
