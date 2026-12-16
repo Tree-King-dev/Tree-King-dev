@@ -1,110 +1,98 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Tailong Lin — Senior Software Engineer" width="100%" />
+# Xander Luis Mercado
 
-<h2 align="center">👋 If my Chinese name is a little tricky to pronounce,<br />feel free to call me <code>James Martinez</code>.</h2>
+**Senior AI / LLM Software Engineer**
+
+AI Model Evaluation · RLHF · Mathematical Reasoning · Python, C++, Go & Rust
+
+[![Location](https://img.shields.io/badge/Cebu,%20Philippines-0f172a?style=flat-square)](https://maps.google.com/?q=Cebu,Philippines)
+[![Email](https://img.shields.io/badge/Email-mankinreal.dev@gmail.com-0f172a?style=flat-square&logo=gmail&logoColor=white)](mailto:mankinreal.dev@gmail.com)
 
 </div>
 
-## About me
+---
 
-I'm a senior software engineer with 14 years of experience designing, building, and maintaining enterprise applications, distributed backend systems, and cloud platforms. I own complex engineering projects from technical design through implementation, testing, and deployment.
+## About Me
 
-- 🔭 **Now:** building Java Spring Boot microservices for enterprise workflow applications with more than 80,000 active users
-- ⚙️ **Focus:** scalable APIs, database performance, event-driven processing, and modernizing legacy systems
-- 🧠 **Also shipping:** Python search services using embeddings and retrieval-augmented generation
-- 🎓 **Education:** B.Eng. in Software Engineering
-- 🌐 **Languages:** Mandarin Chinese (native), English (professional working proficiency)
+AI / ML and LLM Senior Software Engineer with a **Master of Computing** (Computer Science) from the **National University of Singapore**. I specialize in AI model evaluation, RLHF data assessment, algorithm design, and mathematical reasoning across Python, C++, Go, Rust, Java, JavaScript, TypeScript, Scala, SQL, and Bash.
 
-## What I build
+I build evaluation frameworks, develop rubrics, create golden solutions, and evaluate model outputs for correctness, efficiency, and reliability. My work combines deep mathematical knowledge with software engineering to assess AI system performance and investigate failure patterns.
+
+- 🔬 **Now:** Designing AI training & evaluation tasks and reviewing AI-generated code at **Pareto AI**
+- 🧠 **Focus:** LLM coding assessment, RLHF, SFT data evaluation, golden solutions, and adversarial testing
+- 📐 **Math:** Probability, linear algebra, graph theory, optimization, numerical methods, combinatorics
+- 🦀 **Languages:** Python, C++, Go, Rust, Java, TypeScript, Scala, SQL, Bash
+
+## Technical Skills
+
+**Programming Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,go,rust,java,js,ts,scala,bash&theme=dark" alt="Python, C++, Go, Rust, Java, JavaScript, TypeScript, Scala, Bash" />
+</p>
+
+**AI & Machine Learning**
+
+<p>
+  <img src="https://img.shields.io/badge/RLHF-0f172a?style=for-the-badge" alt="RLHF" />
+  <img src="https://img.shields.io/badge/SFT%20Evaluation-0f172a?style=for-the-badge" alt="SFT Evaluation" />
+  <img src="https://img.shields.io/badge/LLM%20Assessment-0f172a?style=for-the-badge" alt="LLM Assessment" />
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-0f172a?style=for-the-badge" alt="Prompt Engineering" />
+  <img src="https://img.shields.io/badge/RAG-0f172a?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/Transformers-0f172a?style=for-the-badge" alt="Transformers" />
+  <img src="https://img.shields.io/badge/NLP-0f172a?style=for-the-badge" alt="NLP" />
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark" alt="PyTorch, TensorFlow" />
+</p>
+
+**Infrastructure & Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,git&theme=dark" alt="Linux, Docker, Kubernetes, AWS, Git" />
+</p>
+
+## Experience
+
+| Period | Role | Company |
+| :-- | :-- | :-- |
+| **Jan 2025 – Present** | Senior AI Training & LLM Evaluation Engineer | **Pareto AI** (Remote, Philippines) |
+| **Sep 2022 – Oct 2024** | Senior AI Training & Machine Learning Engineer | **PAND.AI** (Singapore) |
+| **Oct 2021 – Nov 2022** | Machine Learning & Data Evaluation Engineer | **Senti AI** (Makati City, Philippines) |
+
+## What I Do
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-### 🧩 Backend & distributed systems
-
-Spring Boot microservices, REST and gRPC APIs, and Kafka pipelines that handle more than 1.5 million business events a day.
-
-</td>
-<td width="33%" valign="top">
-
-### ☁️ Cloud & delivery
-
-Containerized services on Kubernetes, CI/CD pipelines, and automated testing that raised critical-service coverage to 85%.
+### AI Model Evaluation
+Design challenging training tasks in Python, C++, Go, Rust, and Java. Review AI-generated code for correctness, complexity, efficiency, and edge-case handling.
 
 </td>
 <td width="33%" valign="top">
 
-### 🖥️ Full-stack & AI features
+### Mathematical Reasoning
+Assess solutions involving probability, linear algebra, combinatorics, numerical analysis, and optimization — identifying errors in assumptions and calculations.
 
-React and Vue dashboards with role-based access, plus RAG-based knowledge search with evaluation cases for answer relevance.
+</td>
+<td width="33%" valign="top">
+
+### Golden Solutions & Testing
+Develop reference implementations with deterministic tests and acceptance criteria. Design adversarial and edge-case tests to uncover algorithmic weaknesses.
 
 </td>
 </tr>
 </table>
 
-## Tech stack
+## Education
 
-**Languages**
+- **Master of Computing** (Computer Science Specialization) — National University of Singapore (NUS), 2019–2021
+- **Bachelor of Science in Computer Science** — University of the Philippines Diliman, 2009–2013
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,py,ts,js&theme=dark" alt="Java, Python, TypeScript, JavaScript" />
-</p>
-
-**Backend**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,fastapi,nodejs,express,hibernate,graphql&theme=dark" alt="Spring Boot, FastAPI, Node.js, Express, Hibernate, GraphQL" />
-</p>
-
-**Frontend**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vue,nextjs,redux,tailwind,html,css&theme=dark" alt="React, Vue.js, Next.js, Redux, Tailwind CSS, HTML5, CSS3" />
-</p>
-
-**Data & messaging**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb,elasticsearch,kafka,rabbitmq&theme=dark" alt="PostgreSQL, MySQL, Redis, MongoDB, Elasticsearch, Apache Kafka, RabbitMQ" />
-</p>
-
-**Cloud & DevOps**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,gitlab,githubactions,terraform,nginx,linux&theme=dark" alt="AWS, Docker, Kubernetes, Jenkins, GitLab CI/CD, GitHub Actions, Terraform, Nginx, Linux" />
-  <br /><br />
-  <img src="https://img.shields.io/badge/Alibaba%20Cloud-0f172a?style=for-the-badge&logo=alibabacloud&logoColor=white" alt="Alibaba Cloud" />
-</p>
-
-**AI & machine learning**
-
-<p>
-  <img src="https://img.shields.io/badge/OpenAI%20API-0f172a?style=for-the-badge" alt="OpenAI API" />
-  <img src="https://img.shields.io/badge/LangChain-0f172a?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/RAG-0f172a?style=for-the-badge" alt="RAG" />
-  <img src="https://img.shields.io/badge/Vector%20Databases-0f172a?style=for-the-badge" alt="Vector databases" />
-  <img src="https://img.shields.io/badge/Embeddings-0f172a?style=for-the-badge" alt="Embeddings" />
-  <img src="https://img.shields.io/badge/LLM%20Evaluation-0f172a?style=for-the-badge" alt="LLM evaluation" />
-</p>
-
-## Featured work
-
-| Project | Stack | What it does |
-| :-- | :-- | :-- |
-| **Enterprise Workflow & Operations Platform** | Java, Spring Boot, PostgreSQL, Redis, Kafka, React, Kubernetes | A workflow platform for approvals, financial records, internal operations, and reporting. Supports about 80,000 active users and handles more than 1.5 million events daily. |
-| **Multi-Tenant SaaS Management System** | Java, Spring Cloud, Vue.js, MySQL, Redis, RabbitMQ | A business management platform for customer accounts, billing, and reporting with tenant-aware data access. Reporting became 45% faster, and the system supports over 120 business customers. |
-| **AI-Powered Internal Knowledge Search** | Python, FastAPI, LangChain, PostgreSQL, vector search, OpenAI API | Lets employees search technical documentation with natural-language questions, using document ingestion, embeddings, vector search, and retrieval-augmented answers. |
-
-## How I work
-
-- **Measure, then optimize.** Query tuning and Redis caching cut average API latency by 38%.
-- **Tests before trust.** JUnit, Mockito, and Testcontainers cover the services that matter most.
-- **Small, deployable pieces.** I refactor monoliths into independently deployable services to simplify releases.
-- **Team multiplier.** Code reviews, architecture discussions, incident investigations, and mentoring are part of shipping.
-
-## GitHub activity
+## GitHub Activity
 
 <div align="center">
 
@@ -119,7 +107,7 @@ React and Vue dashboards with role-based access, plus RAG-based knowledge search
 
 <div align="center">
 
-**Open to conversations about backend architecture, distributed systems, cloud engineering, and AI-powered applications.**
+**Open to conversations about AI model evaluation, LLM training, RLHF, and mathematical reasoning in AI systems.**
 
 <a href="https://tree-king-dev.github.io">Portfolio</a> · <a href="mailto:mankinreal.dev@gmail.com">Email</a>
 
